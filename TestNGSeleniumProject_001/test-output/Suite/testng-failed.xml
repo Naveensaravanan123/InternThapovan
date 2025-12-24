@@ -1,0 +1,48 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">
+<suite name="Failed suite [Suite]" guice-stage="DEVELOPMENT">
+  <listeners>
+    <listener class-name="Listeners.TestListeners"/>
+  </listeners>
+  <test thread-count="5" name="Login Test(failed)">
+    <classes>
+      <class name="Tests.LoginTest">
+        <methods>
+          <include name="Login_EmptyCredentials"/>
+          <include name="Login_InValidCredentials"/>
+          <include name="teardown"/>
+          <include name="Verify_Forgot_password_link"/>
+          <include name="setup"/>
+        </methods>
+      </class> <!-- Tests.LoginTest -->
+    </classes>
+  </test> <!-- Login Test(failed) -->
+  <test thread-count="5" name="Admin Test(failed)">
+    <classes>
+      <class name="Tests.AdminTest">
+        <methods>
+          <include name="Verify_Profile_button"/>
+          <include name="Verify_Clicking_Buzz_Page_displayed"/>
+          <include name="Verify_Clicking_My_Info_Page_displayed"/>
+          <include name="Verify_Clicking_Leave_Page_displayed"/>
+          <include name="Verify_Clicking_Performance_Page_displayed"/>
+          <include name="Verify_PageTitle"/>
+          <include name="teardown"/>
+          <include name="setup"/>
+          <include name="Verify_LogoIsVisible"/>
+          <include name="Verify_Clicking_PIM_Page_displayed"/>
+          <include name="Verify_Clicking_Time_Page_displayed"/>
+          <include name="Verify_LoggedIn_Username_Display"/>
+          <include name="Verify_Update_button"/>
+          <include name="Verify_Clicking_Recruitment_Page_displayed"/>
+          <include name="Verify_Menus_are_displayed"/>
+          <include name="Verify_Clicking_Dashboard_Page_displayed"/>
+          <include name="Verify_Clicking_Admin_Page_displayed"/>
+          <include name="Verify_Clicking_Maintenance_Page_displayed"/>
+          <include name="Verify_Clicking_Claim_Page_displayed"/>
+          <include name="Verify_Clicking_Directory_Page_displayed"/>
+        </methods>
+      </class> <!-- Tests.AdminTest -->
+    </classes>
+  </test> <!-- Admin Test(failed) -->
+</suite> <!-- Failed suite [Suite] -->
